@@ -1,0 +1,11 @@
+export const API_PORT = "8800";
+export const API_BASE_URL = `http://localhost:${API_PORT}`;
+export const BOOK_API_URL = `${API_BASE_URL}/book`;
+export const REVIEW_API_URL = `${API_BASE_URL}/review`;
+export const CUSTOMER_API_URL = `${API_BASE_URL}/user`;
+export const ADMIN_API_URL = `${API_BASE_URL}/admin`;
+export const USER_API_URL = `${API_BASE_URL}/user`;
+export const CONTACT_API_URL = `${API_BASE_URL}/contact`;
+export const LOGIN_API_URL = `${API_BASE_URL}/login`;
+export const AUTHOR_API_URL = `${API_BASE_URL}/author`;
+export const PUBLISHER_API_URL = `${API_BASE_URL}/publisher`;
